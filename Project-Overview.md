@@ -1,5 +1,3 @@
-# Project Overview
-
 ## Overview
 This Automatic Garage Door Management system is based on following components:
 1. Blue Gecko Board
