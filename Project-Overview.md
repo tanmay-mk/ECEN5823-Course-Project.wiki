@@ -13,4 +13,4 @@ Tanmay.Kothale@colorado.edu
 
 ## Schedule Page
 
-Link:
+Link: https://github.com/tanmay-mk/ECEN5823-Course-Project/wiki/Project-Schedule
