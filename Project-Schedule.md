@@ -6,6 +6,6 @@
 | Integration of software and hardware | 08 Dec 2021 | ✔️ | 06 Dec 2021 | Tanmay Mahendra Kothale |
 
 Legend (for progress):
-✔️ : Completed
-➕ : In Progress
-❌ : Did not start
+✔️ : Completed  
+➕ : In Progress  
+❌ : Did not start  
